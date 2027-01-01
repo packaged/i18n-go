@@ -4,7 +4,7 @@ go 1.25.2
 
 require (
 	github.com/packaged/helpers-go v0.0.0-20251202110759-284b6f76f045
-	golang.org/x/text v0.32.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
